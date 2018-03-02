@@ -1,4 +1,3 @@
-<h3>basic</h3>
 ```html
 <html>
 <head>
